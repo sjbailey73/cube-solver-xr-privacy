@@ -120,12 +120,12 @@
       <div class="meta">
         <strong>Application:</strong> Cube Solver XR &bull;
         <strong>Package:</strong> <code>com.cubesolverxr.app</code> &bull;
-        <strong>Last Updated:</strong> October 18, 2026
+        <strong>Last Updated:</strong> December 8, 2026
       </div>
     </div>
 
     <div class="callout">
-      <strong>Privacy-First Commitment:</strong> Cube Solver XR processes all computer vision, voice recognition, and 3D spatial hand tracking <strong>100% locally on your device in real-time</strong>. We do not store, record, or transmit your camera video, audio recordings, or personal photos to any server.
+      <strong>On-Device Sensory Privacy Commitment:</strong> Cube Solver XR processes all computer vision, voice recognition, and 3D spatial hand tracking <strong>100% locally on your device in real-time</strong>. We never record, save, or transmit your camera video, microphone audio, or spatial hand-tracking coordinates to any server. Free-tier monetization, consent preferences, optional feedback, and in-app upgrades are transparently detailed below.
     </div>
 
     <h2>1. Information Processing & Device Permissions</h2>
@@ -152,33 +152,43 @@
       <li><strong>Storage & Sharing:</strong> Spatial coordinates are never saved, logged, or sent off your device.</li>
     </ul>
 
-    <h2>2. Optional Community Feedback & Creator Referral Attribution (<code>android.permission.INTERNET</code>)</h2>
-    <p>The Application uses HTTPS network requests solely for two optional / non-tracking purposes:</p>
+    <h2>2. Advertising, Consent &amp; Google Play Billing (<code>com.google.android.gms.permission.AD_ID</code>)</h2>
+    <p>Beginning with version <code>1.1.0</code>, Cube Solver XR is free to download with optional permanent ad removal:</p>
     <ul>
-      <li><strong>Optional In-App Feedback &amp; Feature Requests:</strong> If you voluntarily submit a feature request or bug report using the in-app Feedback form, the message text, device model/OS version, and (if you choose to provide one) your optional contact email address are transmitted over HTTPS (TLS) so we can review your feedback and follow up. Providing an email address is completely optional.</li>
-      <li><strong>Creator Referral Attribution:</strong> On first launch, the app reads the standard Google Play Install Referrer campaign tag (e.g., <code>creator=alex</code>) and sends a one-time anonymous attribution ping (referral tag, timestamp, and device model) over HTTPS to credit referring creators.</li>
-      <li><strong>Data Deletion Requests:</strong> You may request deletion of any voluntarily submitted feedback or contact email at any time by emailing <a href="mailto:sveventuresllc@gmail.com">sveventuresllc@gmail.com</a>.</li>
+      <li><strong>Google AdMob (Free Tier):</strong> Users on the free tier see periodic 2D adaptive banner ads and occasional interstitial ads (never shown during active solves or inside 3D Spatial XR Full Space mode) powered by <strong>Google AdMob (Google Mobile Ads SDK)</strong>.</li>
+      <li><strong>Grandfathered Paid Owners &amp; <code>Remove Ads</code> Upgrade:</strong> Previous paid owners who installed Cube Solver XR prior to <code>v1.1.0</code> are automatically grandfathered with permanent ad-free access. Any free-tier user may permanently disable all ad requests by purchasing the one-time <strong>Remove Ads</strong> upgrade via <strong>Google Play Billing</strong>. Payment processing is handled exclusively by Google Play; Cube Solver XR never accesses or stores credit card or billing details.</li>
+      <li><strong>Data Processed by Google Mobile Ads SDK (Ad-Supported Tier Only):</strong> When ads are active, the Google Mobile Ads SDK may automatically collect and share <strong>Device &amp; Advertising Identifiers</strong> (resettable Google Advertising ID / <code>AD_ID</code>), <strong>Approximate Location</strong> (coarse IP-derived location), <strong>Ad Interactions</strong> (views, taps, and ad performance), and <strong>Crash Logs &amp; SDK Diagnostics</strong> for advertising, analytics, and fraud prevention. You can reset or limit your Advertising ID anytime in <strong>Android Settings &rarr; Privacy &rarr; Ads</strong>. Learn more at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+      <li><strong>Consent &amp; Privacy Choices (Google UMP):</strong> In the EEA, UK, Switzerland, and applicable US states, Cube Solver XR integrates the <strong>Google User Messaging Platform (UMP)</strong> to gather and enforce your consent or opt-out preferences before requesting ads. Where applicable, you can update your privacy choices anytime in <strong>Setup &rarr; Prefs &rarr; Ad Privacy Choices</strong>.</li>
     </ul>
 
-    <h2>3. Data Storage & Retention</h2>
+    <h2>3. Creator Referral Attribution &amp; Optional Feedback (<code>android.permission.INTERNET</code>)</h2>
+    <p>Cube Solver XR uses encrypted HTTPS requests for optional community support and verified creator purchase attribution:</p>
     <ul>
-      <li><strong>Local Preferences:</strong> Personal solve history (times, Ao5, Ao12 averages, saved cube color customizations) are stored strictly locally on your device in private app storage.</li>
-      <li><strong>Cross-Device Sync:</strong> Solve data can be transferred offline between your headset and phone via optical QR codes. No cloud servers are involved.</li>
-      <li><strong>Data Deletion:</strong> You can wipe all local history anytime within the app's settings, or by uninstalling the application from your device.</li>
+      <li><strong>Creator Referral Attribution (Purchase-Triggered):</strong> On install, the app reads the standard Google Play Install Referrer campaign tag (e.g., <code>creator=alex</code>) and stores it locally on-device. Only if the referred user completes the optional one-time <strong>Remove Ads</strong> upgrade is an anonymous conversion ping (referral tag, pricing tier/currency, device model, and order verification metadata) transmitted over HTTPS (TLS) so referring creators receive accurate credit and refund protection.</li>
+      <li><strong>Optional In-App Feedback &amp; Affiliate Applications:</strong> Under <strong>Setup &rarr; Feedback</strong>, users may voluntarily submit bug reports, enhancement requests, or Creator Referral Link applications. Submitting feedback transmits your message, device model/OS version, and any optional contact email you provide over HTTPS (or via your email app for affiliate applications) to <a href="mailto:sveventuresllc@gmail.com">sveventuresllc@gmail.com</a>.</li>
+      <li><strong>Data Deletion Requests:</strong> You may request deletion of any voluntarily submitted feedback or contact email anytime by emailing <a href="mailto:sveventuresllc@gmail.com">sveventuresllc@gmail.com</a>.</li>
     </ul>
 
-    <h2>4. Children’s Privacy</h2>
-    <p>Cube Solver XR is an educational and puzzle-solving utility. We comply with applicable privacy laws and do not knowingly collect personal information from children under 13.</p>
+    <h2>4. Data Storage &amp; Retention</h2>
+    <ul>
+      <li><strong>Local Preferences:</strong> Personal solve history (times, Ao5, Ao12 averages, custom cube palettes, training progress, achievement ranks, and ad-free entitlement flags) are stored locally on your device in private app storage (with standard Android Auto Backup to preserve legacy paid-owner entitlements across device restores).</li>
+      <li><strong>Cross-Device Sync:</strong> Solve data, saved cubes, and training progress can be transferred offline between your headset and phone via optical QR codes. No cloud user accounts are required.</li>
+      <li><strong>Data Deletion:</strong> Uninstalling the Application or clearing app storage in Android Settings permanently removes all locally stored solve times, cubes, and preferences.</li>
+    </ul>
 
-    <h2>5. Security</h2>
-    <p>All camera analysis, voice recognition, and solver computation run locally on your device hardware, and all optional feedback requests are encrypted in transit using HTTPS/TLS.</p>
+    <h2>5. Children’s Privacy</h2>
+    <p>Cube Solver XR is directed toward audiences aged 13 and older. We comply with COPPA, GDPR, and applicable privacy laws and do not knowingly collect personal information from children under 13 (or the equivalent minimum age in applicable jurisdictions). All camera, voice, and spatial hand-tracking features remain strictly local on-device.</p>
 
-    <h2>6. Contact Us</h2>
-    <p>If you have any questions or data deletion requests regarding this Privacy Policy, please reach out:</p>
+    <h2>6. Security</h2>
+    <p>All camera analysis, voice recognition, hand tracking, and solver computation run locally on your device hardware. Optional feedback submissions, referral conversion verification pings, Google Play Billing transactions, and Google AdMob/UMP communications are encrypted in transit using HTTPS/TLS.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions, privacy inquiries, or data deletion requests regarding this Privacy Policy, please reach out:</p>
     <ul>
       <li><strong>Application Name:</strong> Cube Solver XR</li>
       <li><strong>Package Name:</strong> <code>com.cubesolverxr.app</code></li>
       <li><strong>Support Email:</strong> <a href="mailto:sveventuresllc@gmail.com">sveventuresllc@gmail.com</a></li>
+      <li><strong>In-App Support:</strong> Open Cube Solver XR and go to <strong>Setup &rarr; Feedback</strong>.</li>
     </ul>
 
     <div class="footer">
